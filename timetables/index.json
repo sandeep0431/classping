@@ -1,6 +1,18 @@
 {
   "presets": [
     {
+      "id": "cse-a1-6th-sem",
+      "name": "CSE-A1 (6th Sem)",
+      "description": "Mon–Fri schedule (FREE slots skipped automatically).",
+      "url": "https://raw.githubusercontent.com/sandeep0431/classping/main/timetables/cse-a1_6th_sem_timetable.json"
+    },
+    {
+      "id": "cse-a2-6th-sem",
+      "name": "CSE-A2 (6th Sem)",
+      "description": "Mon–Fri schedule (FREE slots skipped automatically).",
+      "url": "https://raw.githubusercontent.com/sandeep0431/classping/main/timetables/cse-a2_6th_sem_timetable.json"
+    },
+    {
       "id": "cse-b1-6th-sem",
       "name": "CSE-B1 (6th Sem)",
       "description": "Mon–Fri schedule (FREE slots skipped automatically).",

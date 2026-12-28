@@ -1,0 +1,235 @@
+{
+  "title": "CSE-A1 (6th Sem)",
+  "days_schedule": {
+    "Monday": [
+      {
+        "start": "09:00",
+        "end": "10:00",
+        "subject": "SM",
+        "details_as_shown": ["Mon", "9-10", "SM"]
+      },
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "subject": "PE-II",
+        "details_as_shown": ["Mon", "10-11", "PE-II"]
+      },
+      {
+        "start": "11:00",
+        "end": "13:00",
+        "subject": "CD Lab",
+        "room": "CS-208",
+        "details_as_shown": ["Mon", "11-1", "CD Lab (CS-208)"]
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "subject": "FREE",
+        "details_as_shown": ["Mon", "1-2", "LUNCH"]
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "subject": "ED",
+        "details_as_shown": ["Mon", "2-3", "ED"]
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "subject": "ED",
+        "details_as_shown": ["Mon", "3-4", "ED"]
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "subject": "EE",
+        "details_as_shown": ["Mon", "4-5", "EE"]
+      }
+    ],
+    "Tuesday": [
+      {
+        "start": "09:00",
+        "end": "10:00",
+        "subject": "FREE",
+        "details_as_shown": ["Tue", "9-10", "—"]
+      },
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "subject": "FREE",
+        "details_as_shown": ["Tue", "10-11", "—"]
+      },
+      {
+        "start": "11:00",
+        "end": "13:00",
+        "subject": "SE Lab",
+        "room": "CS-107",
+        "details_as_shown": ["Tue", "11-1", "SE Lab (CS-107)"]
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "subject": "FREE",
+        "details_as_shown": ["Tue", "1-2", "LUNCH"]
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "subject": "FREE",
+        "details_as_shown": ["Tue", "2-3", "—"]
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "subject": "EE",
+        "details_as_shown": ["Tue", "3-4", "EE"]
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "subject": "EE",
+        "details_as_shown": ["Tue", "4-5", "EE"]
+      }
+    ],
+    "Wednesday": [
+      {
+        "start": "09:00",
+        "end": "10:00",
+        "subject": "CD",
+        "details_as_shown": ["Wed", "9-10", "CD"]
+      },
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "subject": "SE",
+        "details_as_shown": ["Wed", "10-11", "SE"]
+      },
+      {
+        "start": "11:00",
+        "end": "13:00",
+        "subject": "FREE",
+        "details_as_shown": ["Wed", "11-1", "—"]
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "subject": "FREE",
+        "details_as_shown": ["Wed", "1-2", "LUNCH"]
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "subject": "FREE",
+        "details_as_shown": ["Wed", "2-3", "—"]
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "subject": "FREE",
+        "details_as_shown": ["Wed", "3-4", "—"]
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "subject": "FREE",
+        "details_as_shown": ["Wed", "4-5", "—"]
+      }
+    ],
+    "Thursday": [
+      {
+        "start": "09:00",
+        "end": "10:00",
+        "subject": "CD",
+        "details_as_shown": ["Thu", "9-10", "CD"]
+      },
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "subject": "SE",
+        "details_as_shown": ["Thu", "10-11", "SE"]
+      },
+      {
+        "start": "11:00",
+        "end": "13:00",
+        "subject": "FREE",
+        "details_as_shown": ["Thu", "11-1", "—"]
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "subject": "FREE",
+        "details_as_shown": ["Thu", "1-2", "LUNCH"]
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "subject": "FREE",
+        "details_as_shown": ["Thu", "2-3", "—"]
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "subject": "PE-II",
+        "details_as_shown": ["Thu", "3-4", "PE-II"]
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "subject": "SM",
+        "details_as_shown": ["Thu", "4-5", "SM"]
+      }
+    ],
+    "Friday": [
+      {
+        "start": "09:00",
+        "end": "10:00",
+        "subject": "SM",
+        "details_as_shown": ["Fri", "9-10", "SM"]
+      },
+      {
+        "start": "10:00",
+        "end": "11:00",
+        "subject": "CD",
+        "details_as_shown": ["Fri", "10-11", "CD"]
+      },
+      {
+        "start": "11:00",
+        "end": "12:00",
+        "subject": "PE-II",
+        "details_as_shown": ["Fri", "11-12", "PE-II"]
+      },
+      {
+        "start": "12:00",
+        "end": "13:00",
+        "subject": "SE",
+        "details_as_shown": ["Fri", "12-1", "SE"]
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "subject": "FREE",
+        "details_as_shown": ["Fri", "1-2", "LUNCH"]
+      },
+      {
+        "start": "14:00",
+        "end": "15:00",
+        "subject": "FREE",
+        "details_as_shown": ["Fri", "2-3", "—"]
+      },
+      {
+        "start": "15:00",
+        "end": "16:00",
+        "subject": "FREE",
+        "details_as_shown": ["Fri", "3-4", "—"]
+      },
+      {
+        "start": "16:00",
+        "end": "17:00",
+        "subject": "FREE",
+        "details_as_shown": ["Fri", "4-5", "—"]
+      }
+    ],
+    "Saturday": [],
+    "Sunday": []
+  }
+}
